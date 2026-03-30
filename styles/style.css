@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:wght@400;600&display=swap');
+
+:root {
+    --cor-primaria : #0000 ;
+    --cor-secundaria : #F6F6F6 ;
+    --cor-terciaria : #F6F600 ;
+    --cor-houver : #272727 ;
+    --fonte-primaria : 'Krona One ' , sans-serif;
+    --fonte-secundaria : 'Montserrat' , sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    box-sizing: border-box;
+    background-color: black;
+    color: white;
+}
+
+.cabecalho {
+    padding: 1% 0% 0% 15%;
+}
+
+.cabecalho__menu {
+    display: flex;
+    gap: 80px;
+}
+
+.cabecalho__menu__link {
+    color: yellow;
+    font-size: 24px;
+    font-weight: 600px;
+    font-family: 'Montserrat' , sans-serif;
+    text-decoration: none;
+}
+
+.titulo-marcado{
+    color: yellow;
+
+}
+
+p {
+    color: white;
+}
+
+.apresentacao {
+  padding: 5% 15%;    
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+img{
+    width: 400px;
+}
+
+.icon__git {
+    width: 32px;
+}
+
+.icon__insta {
+    width: 32px;
+}
+
+.icon__linkedin {
+    width: 32px;
+}
+
+.apresentacao__corpo{
+    width: 615px;
+    display: flex;
+    flex-direction: column;
+    gap :40px;
+}
+
+.apresentacao__conteudo__titulo {
+    font-size : 36px;
+    font-family: 'Krona One ' , sans-serif;
+}
+
+.apresentacao__conteudo__texto {
+    font-size: 24px;
+    font-family: 'Montserrat', sans-serif;
+    gap: 20px;
+    padding: 20px 0 ;
+}
+
+.apresentacao__links {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+}
+
+h2 {
+    color: white;
+}
+
+.apresentacao__links__botao {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    border: 2px solid yellow;
+    width: 378px;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 24px;
+    font-weight: 600;
+    padding: 21.5px 0;
+    text-decoration: none;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.apresentacao__links__botao:hover {
+    background-color: #272727;
+}
+
+.rodape {
+    background-color: yellow;
+    text-align: center;
+    padding: 24px;
+    font-size: 24px;
+    font-weight: 400px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.fonte__rodape {
+    color: black;
+}
+
